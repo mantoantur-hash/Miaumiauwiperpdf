@@ -1,0 +1,3 @@
+unzip backup-forge-silent-v02.zip
+cd ...
+cargo build --release
